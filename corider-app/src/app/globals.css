@@ -1,0 +1,188 @@
+@import "tailwindcss";
+
+/* ── Co-Rider Design System ── */
+
+:root {
+  /* Core Brand */
+  --cr-primary: #003422;
+  --cr-primary-container: #0f4c35;
+  --cr-on-primary: #ffffff;
+  --cr-on-primary-container: #82bc9e;
+  --cr-secondary: #1b6d24;
+  --cr-secondary-container: #a0f399;
+  --cr-on-secondary: #ffffff;
+  --cr-on-secondary-container: #217128;
+  --cr-accent: #2E7D32;
+  --cr-live: #22C55E;
+
+  /* Surface */
+  --cr-background: #f8faf6;
+  --cr-surface: #ffffff;
+  --cr-surface-dim: #d9dbd7;
+  --cr-surface-bright: #f8faf6;
+  --cr-surface-container: #edeeea;
+  --cr-surface-container-low: #f2f4f0;
+  --cr-surface-container-high: #e7e9e5;
+  --cr-surface-container-highest: #e1e3df;
+  --cr-on-surface: #191c1a;
+  --cr-on-surface-variant: #404943;
+
+  /* Inverse */
+  --cr-inverse-surface: #2e312f;
+  --cr-inverse-on-surface: #eff1ed;
+  --cr-inverse-primary: #99d3b4;
+
+  /* Borders */
+  --cr-outline: #707973;
+  --cr-outline-variant: #c0c9c1;
+  --cr-border-subtle: #E5E7EB;
+
+  /* Semantic */
+  --cr-error: #ba1a1a;
+  --cr-error-container: #ffdad6;
+  --cr-on-error: #ffffff;
+  --cr-on-error-container: #93000a;
+  --cr-alert-red: #E53935;
+  --cr-warning-amber: #FB8C00;
+
+  /* Tertiary */
+  --cr-tertiary: #4e1d1d;
+  --cr-tertiary-container: #693232;
+  --cr-on-tertiary: #ffffff;
+  --cr-on-tertiary-container: #e79b9a;
+  --cr-tertiary-fixed: #ffdad8;
+
+  /* Fixed */
+  --cr-primary-fixed: #b4f0d0;
+  --cr-primary-fixed-dim: #99d3b4;
+  --cr-secondary-fixed: #a3f69c;
+  --cr-secondary-fixed-dim: #88d982;
+
+  /* Text */
+  --cr-text-primary: #1A1A1A;
+  --cr-text-secondary: #6B7280;
+
+  /* Spacing */
+  --cr-nav-height: 72px;
+  --cr-header-height: 64px;
+}
+
+@theme inline {
+  /* Colors */
+  --color-primary: var(--cr-primary);
+  --color-primary-container: var(--cr-primary-container);
+  --color-on-primary: var(--cr-on-primary);
+  --color-on-primary-container: var(--cr-on-primary-container);
+  --color-secondary: var(--cr-secondary);
+  --color-secondary-container: var(--cr-secondary-container);
+  --color-on-secondary: var(--cr-on-secondary);
+  --color-on-secondary-container: var(--cr-on-secondary-container);
+  --color-accent: var(--cr-accent);
+  --color-live: var(--cr-live);
+  --color-background: var(--cr-background);
+  --color-surface: var(--cr-surface);
+  --color-surface-dim: var(--cr-surface-dim);
+  --color-surface-bright: var(--cr-surface-bright);
+  --color-surface-container: var(--cr-surface-container);
+  --color-surface-container-low: var(--cr-surface-container-low);
+  --color-surface-container-high: var(--cr-surface-container-high);
+  --color-surface-container-highest: var(--cr-surface-container-highest);
+  --color-on-surface: var(--cr-on-surface);
+  --color-on-surface-variant: var(--cr-on-surface-variant);
+  --color-inverse-surface: var(--cr-inverse-surface);
+  --color-inverse-on-surface: var(--cr-inverse-on-surface);
+  --color-inverse-primary: var(--cr-inverse-primary);
+  --color-outline: var(--cr-outline);
+  --color-outline-variant: var(--cr-outline-variant);
+  --color-border-subtle: var(--cr-border-subtle);
+  --color-error: var(--cr-error);
+  --color-error-container: var(--cr-error-container);
+  --color-on-error: var(--cr-on-error);
+  --color-on-error-container: var(--cr-on-error-container);
+  --color-alert-red: var(--cr-alert-red);
+  --color-warning-amber: var(--cr-warning-amber);
+  --color-tertiary: var(--cr-tertiary);
+  --color-tertiary-container: var(--cr-tertiary-container);
+  --color-on-tertiary: var(--cr-on-tertiary);
+  --color-on-tertiary-container: var(--cr-on-tertiary-container);
+  --color-tertiary-fixed: var(--cr-tertiary-fixed);
+  --color-primary-fixed: var(--cr-primary-fixed);
+  --color-primary-fixed-dim: var(--cr-primary-fixed-dim);
+  --color-secondary-fixed: var(--cr-secondary-fixed);
+  --color-secondary-fixed-dim: var(--cr-secondary-fixed-dim);
+  --color-text-primary: var(--cr-text-primary);
+  --color-text-secondary: var(--cr-text-secondary);
+
+  /* Typography */
+  --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+
+  /* Spacing */
+  --spacing-unit-xs: 4px;
+  --spacing-unit-sm: 8px;
+  --spacing-unit-md: 12px;
+  --spacing-unit-lg: 16px;
+  --spacing-unit-xl: 24px;
+  --spacing-unit-2xl: 32px;
+  --spacing-unit-3xl: 48px;
+  --spacing-unit-4xl: 64px;
+  --spacing-nav: var(--cr-nav-height);
+  --spacing-header: var(--cr-header-height);
+}
+
+/* ── Global Styles ── */
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-family: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  background: var(--cr-background);
+  color: var(--cr-on-surface);
+  min-height: 100dvh;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ── Utility Classes ── */
+
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+.safe-bottom { padding-bottom: env(safe-area-inset-bottom, 0px); }
+.safe-top { padding-top: env(safe-area-inset-top, 0px); }
+
+/* ── Live Pulse Animation ── */
+@keyframes livePulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.5; transform: scale(1.2); }
+}
+.animate-live-pulse {
+  animation: livePulse 2s ease-in-out infinite;
+}
+
+/* ── Map Container ── */
+.leaflet-container {
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+}
+
+/* ── Bottom Sheet ── */
+.bottom-sheet-overlay {
+  background: rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(4px);
+}
+
+/* ── Card Shadows ── */
+.card-shadow {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+.card-shadow-lg {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+.nav-shadow {
+  box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.05);
+}

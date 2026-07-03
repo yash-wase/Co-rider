@@ -1,0 +1,91 @@
+# ─────────────────────────────────────────────
+#  Co-Rider MVP — Root .gitignore
+# ─────────────────────────────────────────────
+
+# ── Dependencies ──────────────────────────────
+node_modules/
+.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# ── Environment & Secrets ─────────────────────
+# Never commit credentials, API keys, or tokens
+.env
+.env.*
+.env.local
+.env.development
+.env.development.local
+.env.test
+.env.test.local
+.env.production
+.env.production.local
+*.pem
+*.key
+*.cert
+*.p12
+*.pfx
+secrets/
+config/secrets.*
+
+# ── Next.js ───────────────────────────────────
+.next/
+out/
+next-env.d.ts
+
+# ── Build Outputs ─────────────────────────────
+build/
+dist/
+.output/
+
+# ── TypeScript ────────────────────────────────
+*.tsbuildinfo
+
+# ── Testing & Coverage ────────────────────────
+coverage/
+.nyc_output/
+test-results/
+playwright-report/
+
+# ── Logs ──────────────────────────────────────
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ── OS & Editor Noise ─────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ── Deployment ────────────────────────────────
+.vercel/
+.netlify/
+.fly/
+
+# ── Misc ──────────────────────────────────────
+*.local
+.cache/
+.temp/
+tmp/
